@@ -3,7 +3,7 @@
 
 package:
   name: r-bfa
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 66e4efbc87cb5f565e5f791bdeb323e45c962e14db44ac33f8880bda0d21c622
 
 build:
-  number: 1007
+  number: 1008
   rpaths:
     - lib/R/lib/
     - lib/
